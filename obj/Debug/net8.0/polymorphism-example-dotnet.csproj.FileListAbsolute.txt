@@ -1,0 +1,14 @@
+D:\Code\Coding Foundation\polymorphism-example-dotnet\bin\Debug\net8.0\polymorphism-example-dotnet.exe
+D:\Code\Coding Foundation\polymorphism-example-dotnet\bin\Debug\net8.0\polymorphism-example-dotnet.deps.json
+D:\Code\Coding Foundation\polymorphism-example-dotnet\bin\Debug\net8.0\polymorphism-example-dotnet.runtimeconfig.json
+D:\Code\Coding Foundation\polymorphism-example-dotnet\bin\Debug\net8.0\polymorphism-example-dotnet.dll
+D:\Code\Coding Foundation\polymorphism-example-dotnet\bin\Debug\net8.0\polymorphism-example-dotnet.pdb
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\polymorphism-example-dotnet.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\polymorphism-example-dotnet.AssemblyInfoInputs.cache
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\polymorphism-example-dotnet.AssemblyInfo.cs
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\polymorphism-example-dotnet.csproj.CoreCompileInputs.cache
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\polymorphism-example-dotnet.dll
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\refint\polymorphism-example-dotnet.dll
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\polymorphism-example-dotnet.pdb
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\polymorphism-example-dotnet.genruntimeconfig.cache
+D:\Code\Coding Foundation\polymorphism-example-dotnet\obj\Debug\net8.0\ref\polymorphism-example-dotnet.dll
